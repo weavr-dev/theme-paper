@@ -2,8 +2,11 @@
   "format": 1,
   "id": "paper",
   "name": {"en": "Paper", "tr": "Kâğıt"},
-  "about": {"en": "Warm and light, for a bright room.", "tr": "Aydınlık bir oda için sıcak ve açık."},
-  "version": "1.0.0",
+  "about": {
+    "en": "Warm paper colours for the whole window: a light theme for a bright room.",
+    "tr": "Bütün pencere için sıcak kâğıt renkleri: aydınlık bir oda için açık bir tema."
+  },
+  "version": "1.0.1",
   "author": "weavr-dev",
   "look": "light",
   "colours": {
