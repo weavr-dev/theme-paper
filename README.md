@@ -1,6 +1,6 @@
 # Paper
 
-Warm paper colours for the whole window, for a bright room. A light theme for the [Weavr](https://weavr.dev) app.
+Warm paper colours for the whole window: light for a bright room, dark for the evening. A theme for the [Weavr](https://weavr.dev) app.
 
 ![The Weavr window in warm paper colours with two terminals beside each other](pictures/overview.png)
 
@@ -10,13 +10,13 @@ The pictures show a made-up shop. “Demo Agent” stands for the coding agent y
 
 Every part of the window has a colour of this theme: the list of terminals, the tabs, the terminals, menus, questions and buttons.
 
-| Part | Colour |
-| --- | --- |
-| Terminals | `#fbf7ee` |
-| List of terminals and panels | `#f1ebdd` |
-| Cards, menus and questions | `#fffdf7` |
-| Text, and quieter text | `#2b2519`, `#61563f` |
-| The mark of what is chosen, main buttons, and the sign for finished | `#7a3f0c` |
+| Part | Light | Dark |
+| --- | --- | --- |
+| Terminals | `#fbf7ee` | `#1c1813` |
+| List of terminals and panels | `#f1ebdd` | `#231e17` |
+| Cards, menus and questions | `#fffdf7` | `#2c261d` |
+| Text, and quieter text | `#2b2519`, `#61563f` | `#efe6d3`, `#c2b59b` |
+| The mark of what is chosen, main buttons, and the sign for finished | `#7a3f0c` | `#e8a866` |
 
 ![The command list is open over the terminals](pictures/menu.png)
 
@@ -27,13 +27,13 @@ These stay as they are in Weavr: the sixteen colours that programs in a terminal
 1. Press **Use** beside **Paper** under **Settings → Mods and themes → Installed**.
 2. To go back, press **Use** beside another theme or beside **Weavr**, the look everybody starts with.
 
-Weavr stays light after you went back. If you had it otherwise before, choose that again under **Settings → Look and language → Colours**.
-
 Using a theme puts the panels of all mods back to the sides they have of their own.
 
 ## Settings
 
-It has none. It has light colours only: if you choose **Dark** under **Settings → Look and language → Colours**, you see Weavr's own dark colours.
+It has none. Light or dark is what you choose under **Settings → Look and language → Colours**, or what your computer has. The pictures show the light colours.
+
+If you used Paper before version 1.1, Weavr was set to light by it: choose **Dark** there once.
 
 ## What it may do
 
